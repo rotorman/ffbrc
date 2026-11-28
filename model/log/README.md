@@ -1,0 +1,1 @@
+Sample log output, while driving (relatively slowly indoors) with the car over some obstacles.
