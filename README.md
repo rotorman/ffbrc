@@ -58,6 +58,9 @@ Due to my desire to add the load cell based reference sensor in between the stee
 <a href="/docs/assets/car_01.jpg"><img src="/docs/assets/car_01.jpg" height="200"></a>
 <a href="/docs/assets/car_02.jpg"><img src="/docs/assets/car_02.jpg" height="200"></a>
 <a href="/docs/assets/car_03.jpg"><img src="/docs/assets/car_03.jpg" height="200"></a>
+
+Note the <a href="https://de.aliexpress.com/item/1005006230563668.html">INA333 based load cell instrumentation amplifier board</a> (in violet) embedded on a rail of the side of the 3D printed housing:
+
 <a href="/docs/assets/car_04.jpg"><img src="/docs/assets/car_04.jpg" height="200"></a>
 
 You can find the 3D printable ST3020 servo mount in 3MF format under: <a href="/docs/assets/ST3020_mount.3mf">/docs/assets/ST3020_mount.3mf</a>
