@@ -103,6 +103,6 @@ You can find the 3D printable RadioMaster MT12 steering wheel grip rubber mount 
 
 Plan to use <a href="https://www.makerfabs.com/simplefocmini.html">SimpleFOC Mini v2.3</a> board to control the motor. There are two major benefits of this newer version, in comparison to the  original setup by `Indeterminate Design`, where a <a href="https://docs.simplefoc.com/mini_v1_connect_hardware">SimpleFOC Mini v1.0</a> board was used. The newer v2.3 board has support to sense the motor phase currents (<a href="https://docs.simplefoc.com/low_side_current_sense">low-side current sensing</a>) and also can operate down to 5V, meaning does not need in EdgeTX radios unusual 3S setup, but can use the std. 2S LiPo as the power source.
 
-Initial <a href="https://github.com/simplefoc/Arduino-FOC">SimpleFOC library</a> tests on a <a href="https://www.pjrc.com/store/teensy40.html">Teensy 4.0</a> radio side control board and <a href="https://iflight-rc.eu/en/products/as5048a-magnetic-encoder?variant=49185000685833">iFlight iPower AS5048A encodera</a>, look promising.
+Initial <a href="https://github.com/simplefoc/Arduino-FOC">SimpleFOC library</a> tests on a <a href="https://www.pjrc.com/store/teensy40.html">Teensy 4.0</a> radio side control board and <a href="https://iflight-rc.eu/en/products/as5048a-magnetic-encoder?variant=49185000685833">iFlight iPower AS5048A encoder</a>, look promising.
 
 Further work is still in progress.
