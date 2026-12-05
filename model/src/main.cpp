@@ -22,7 +22,7 @@
    * https://github.com/ftservo/FTServo_Arduino/blob/main/examples/SMS_STS/WritePos/
    * https://github.com/ZZ-Cat/CRSFforArduino/blob/Main-Trunk/examples/platformio/
    * https://github.com/ZZ-Cat/CRSFforArduino/blob/Main-Trunk/examples/telemetry/
-   */
+*/
 
 #include "arduino_freertos.h"
 
@@ -182,6 +182,7 @@ FLASHMEM __attribute__((noinline)) void setup() {
     ::Serial.begin(921600);
     ::pinMode(arduino::LED_BUILTIN, arduino::OUTPUT);
     ::digitalWriteFast(arduino::LED_BUILTIN, arduino::LOW);
+    delay(1500);
 
     ::Serial.print("\nSAMPLES_PER_SECOND: ");
     ::Serial.println(SAMPLES_PER_SECOND);
@@ -208,7 +209,6 @@ FLASHMEM __attribute__((noinline)) void setup() {
     // Initialize serial servo port
     Serial8.begin(1000000);
     sms_sts.pSerial = &Serial8;
-    delay(1000);
 
     // Initialise CRSF for Arduino library
     crsf = new CRSFforArduino(&Serial7, 29, 28);
